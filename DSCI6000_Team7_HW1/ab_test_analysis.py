@@ -1,6 +1,6 @@
 """
 DSCI 6000 作业1 - A/B测试统计分析
-Team5-7: 宋宇、李苏阳、林晓辰、王松、徐思强
+Team5-7: 宋宇、李苏阳、林晓晨、王松、徐思强
 """
 
 import numpy as np
@@ -43,7 +43,7 @@ plt.rcParams['axes.unicode_minus'] = False
 # ==================== 数据准备 ====================
 print("="*60)
 print("DSCI 6000 作业1 - A/B测试统计分析")
-print("Team5-7: 宋宇、李苏洋、林晓辰、王松、徐思强")
+print("Team5-7: 宋宇、李苏阳、林晓晨、王松、徐思强")
 print(f"本次运行时间戳: {RUN_TIMESTAMP}")
 print(f"输出目录: {OUTPUT_DIR}")
 print("="*60)
